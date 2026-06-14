@@ -692,23 +692,29 @@ border-slate-200">
   >
 
     <button
-      onClick={() =>
-        openExpediente(
-          reporte
-        )
-      }
-      className="
-        bg-teal-600
-        hover:bg-teal-700
-        text-white
-        px-4
-        py-2
-        rounded-lg
-        text-sm
-      "
-    >
-      Ver
-    </button>
+  onClick={() => {
+
+    setReporteSeleccionado(
+      reporte
+    );
+
+    setModalResumen(
+      true
+    );
+
+  }}
+  className="
+    bg-teal-600
+    hover:bg-teal-700
+    text-white
+    px-4
+    py-2
+    rounded-lg
+    text-sm
+  "
+>
+  Ver
+</button>
 
     <a
       href={`/api/word/${reporte.$id}`}
